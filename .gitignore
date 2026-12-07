@@ -1,0 +1,22 @@
+# Runtime / secrets
+c2.db
+c2.db-shm
+c2.db-wal
+.master_key
+.operator_token
+logs/
+certs/*.crt
+certs/*.key
+*.id
+
+# Build artifacts (optional: keep bin/agent if you want)
+# bin/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
